@@ -9,3 +9,5 @@ publish/
 *appsettings.Development.json
 docker-compose*
 *.tar
+
+.env

@@ -3,3 +3,6 @@
 .git
 .vs
 *.tar
+.env
+# Local settings hold MQTT credentials; containers are configured through environment variables
+**/appsettings*.json
